@@ -2,14 +2,25 @@
   "plugins": [
     {
       "id": "markdown-visualizer",
-      "version": "v1.1.0",
+      "version": "v1.2.0",
       "name": "Markdown Visualizer",
       "type": "plugin",
       "author": "Kodo Team",
-      "description": "Live CommonMark and GitHub Flavored Markdown preview with nested lists, tables, task lists, local images, relative links, code copy, and Kodo theme integration.",
-      "downloadUrl": "https://raw.githubusercontent.com/Kodo-IDE/Kodo-Extensions/main/Extensions/Markdown-Visualizer-v1.1.0.kox",
-      "fileName": "Markdown-Visualizer-v1.1.0.kox",
+      "description": "Live markdown preview alongside the editor for .md, .markdown, .mdx and more - updates as you type, nested lists, aligned tables, task lists, GitHub alerts, syntax-highlighted code, images and badges, scroll sync, and full Kodo theme integration.",
+      "downloadUrl": "https://raw.githubusercontent.com/Kodo-IDE/Kodo-Extensions/main/Extensions/Markdown-Visualizer-v1.2.0.kox",
+      "fileName": "Markdown-Visualizer-v1.2.0.kox",
       "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/4/48/Markdown-mark.svg"
+    },
+    {
+      "id": "html-svg-previewer",
+      "version": "v1.0.0",
+      "name": "HTML & SVG Previewer",
+      "type": "plugin",
+      "author": "Kodo Team",
+      "description": "Live SVG and embedded HTML previews beside the editor.",
+      "downloadUrl": "https://raw.githubusercontent.com/Kodo-IDE/Kodo-Extensions/main/Extensions/HtmlSvgPreviewer-v1.0.0.kox",
+      "fileName": "HtmlSvgPreviewer-v1.0.0.kox",
+      "iconUrl": "https://raw.githubusercontent.com/Kodo-IDE/Kodo-Extensions/main/Extensions/HtmlSvgPreviewer-icon.svg"
     },
     {
       "id": "git-source-control",
