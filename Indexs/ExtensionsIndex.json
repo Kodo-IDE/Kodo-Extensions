@@ -2,14 +2,14 @@
   "extensions": [
     {
       "id": "csharp-kodo-extension",
-      "version": "v2.1.1",
+      "version": "v2.1.2",
       "name": "C# Language Support",
       "type": "language",
       "author": "Kodo Team",
       "description": "Syntax highlighting for C# files, including .csproj and most other .NET based languages.",
-      "fileName": "C#-Kodo-Extension-v2.1.1.kox",
-      "downloadUrl": "https://raw.githubusercontent.com/Kodo-IDE/Kodo-Extensions/main/Extensions/C%23-Kodo-Extension-v2.1.1.kox",
-      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Logo_C_sharp.svg"
+      "fileName": "C#-Kodo-Extension-v2.1.2.kox",
+      "downloadUrl": "https://raw.githubusercontent.com/Kodo-IDE/Kodo-Extensions/main/Extensions/C%23-Kodo-Extension-v2.1.2.kox",
+      "iconUrl": "https://raw.githubusercontent.com/Kodo-IDE/Kodo-Extensions/main/Extensions/csharp-logo.png"
     },
     {
       "id": "ksp-module-manager-config",
@@ -56,14 +56,25 @@
       "iconUrl": "https://raw.githubusercontent.com/Kodo-IDE/Kodo-Extensions/main/Extensions/high-contrast-icon.png"
     },
     {
+      "id": "c-kodo-extension",
+      "version": "v1.0.0",
+      "name": "C Language Support",
+      "type": "language",
+      "author": "Kodo Team",
+      "description": "Syntax highlighting, diagnostics and language server support for C files.",
+      "fileName": "C-Kodo-Extension-v1.0.0.kox",
+      "downloadUrl": "https://raw.githubusercontent.com/Kodo-IDE/Kodo-Extensions/main/Extensions/C-Kodo-Extension-v1.0.0.kox",
+      "iconUrl": "https://raw.githubusercontent.com/Kodo-IDE/Kodo-Extensions/main/Extensions/c-icon.png"
+    },
+    {
       "id": "cpp-kodo-extension",
-      "version": "v2.1.0",
+      "version": "v2.2.0",
       "name": "C++ Language Support",
       "type": "language",
       "author": "Kodo Team",
-      "description": "Syntax highlighting for C and C++ files.",
-      "fileName": "C++-Kodo-Extension-v2.1.0.kox",
-      "downloadUrl": "https://raw.githubusercontent.com/Kodo-IDE/Kodo-Extensions/main/Extensions/C%2B%2B-Kodo-Extension-v2.1.0.kox",
+      "description": "Syntax highlighting for C++ files.",
+      "fileName": "C++-Kodo-Extension-v2.2.0.kox",
+      "downloadUrl": "https://raw.githubusercontent.com/Kodo-IDE/Kodo-Extensions/main/Extensions/C%2B%2B-Kodo-Extension-v2.2.0.kox",
       "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/1/18/ISO_C%2B%2B_Logo.svg"
     },
     {
@@ -296,6 +307,61 @@
       "fileName": "C-Prime-Kodo-Extension-v1.3.5.kox",
       "downloadUrl": "https://raw.githubusercontent.com/lehrmanaidins/C-Prime/main/Editor-Extensions/Kodo/C-Prime-Kodo-Extension-v1.3.5.kox",
       "iconUrl": "https://raw.githubusercontent.com/lehrmanaidins/C-Prime/main/Editor-Extensions/Kodo/icon.png"
+    },
+    {
+      "id": "go-kodo-extension",
+      "version": "v1.0.0",
+      "name": "Go Language Support",
+      "type": "language",
+      "author": "Kodo Team",
+      "description": "Syntax highlighting, diagnostics and language server support for Go files.",
+      "fileName": "Go-Kodo-Extension-v1.0.0.kox",
+      "downloadUrl": "https://raw.githubusercontent.com/Kodo-IDE/Kodo-Extensions/main/Extensions/Go-Kodo-Extension-v1.0.0.kox",
+      "iconUrl": "https://raw.githubusercontent.com/Kodo-IDE/Kodo-Extensions/main/Extensions/go-icon.png"
+    },
+    {
+      "id": "php-kodo-extension",
+      "version": "v1.0.0",
+      "name": "PHP Language Support",
+      "type": "language",
+      "author": "Kodo Team",
+      "description": "Syntax highlighting, diagnostics and language server support for PHP files.",
+      "fileName": "PHP-Kodo-Extension-v1.0.0.kox",
+      "downloadUrl": "https://raw.githubusercontent.com/Kodo-IDE/Kodo-Extensions/main/Extensions/PHP-Kodo-Extension-v1.0.0.kox",
+      "iconUrl": "https://raw.githubusercontent.com/Kodo-IDE/Kodo-Extensions/main/Extensions/php-icon.png"
+    },
+    {
+      "id": "kotlin-kodo-extension",
+      "version": "v1.0.0",
+      "name": "Kotlin Language Support",
+      "type": "language",
+      "author": "Kodo Team",
+      "description": "Syntax highlighting, diagnostics and language server support for Kotlin files.",
+      "fileName": "Kotlin-Kodo-Extension-v1.0.0.kox",
+      "downloadUrl": "https://raw.githubusercontent.com/Kodo-IDE/Kodo-Extensions/main/Extensions/Kotlin-Kodo-Extension-v1.0.0.kox",
+      "iconUrl": "https://raw.githubusercontent.com/Kodo-IDE/Kodo-Extensions/main/Extensions/kotlin-icon.png"
+    },
+    {
+      "id": "swift-kodo-extension",
+      "version": "v1.0.0",
+      "name": "Swift Language Support",
+      "type": "language",
+      "author": "Kodo Team",
+      "description": "Syntax highlighting, diagnostics and language server support for Swift files.",
+      "fileName": "Swift-Kodo-Extension-v1.0.0.kox",
+      "downloadUrl": "https://raw.githubusercontent.com/Kodo-IDE/Kodo-Extensions/main/Extensions/Swift-Kodo-Extension-v1.0.0.kox",
+      "iconUrl": "https://raw.githubusercontent.com/Kodo-IDE/Kodo-Extensions/main/Extensions/swift-icon.png"
+    },
+    {
+      "id": "lua-kodo-extension",
+      "version": "v1.0.0",
+      "name": "Lua Language Support",
+      "type": "language",
+      "author": "Kodo Team",
+      "description": "Syntax highlighting, diagnostics and language server support for Lua files.",
+      "fileName": "Lua-Kodo-Extension-v1.0.0.kox",
+      "downloadUrl": "https://raw.githubusercontent.com/Kodo-IDE/Kodo-Extensions/main/Extensions/Lua-Kodo-Extension-v1.0.0.kox",
+      "iconUrl": "https://raw.githubusercontent.com/Kodo-IDE/Kodo-Extensions/main/Extensions/lua-icon.png"
     }
   ]
 }
