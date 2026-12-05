@@ -200,13 +200,13 @@
     },
     {
       "id": "markdown-kodo-extension",
-      "version": "v2.1.0",
+      "version": "v2.2.0",
       "name": "Markdown Language Support",
       "type": "language",
       "author": "Kodo Team",
-      "description": "Syntax highlighting for Markdown and reStructuredText files, including improved fenced-code, inline code, headings, links, and table formatting.",
-      "fileName": "Markdown-Kodo-Extension-v2.1.0.kox",
-      "downloadUrl": "https://raw.githubusercontent.com/Kodo-IDE/Kodo-Extensions/main/Extensions/Markdown-Kodo-Extension-v2.1.0.kox",
+      "description": "Syntax highlighting for Markdown and reStructuredText files, including fenced and inline code, headings, links, tables, and warnings for unclosed fences, inline code, HTML comments and link destinations.",
+      "fileName": "Markdown-Kodo-Extension-v2.2.0.kox",
+      "downloadUrl": "https://raw.githubusercontent.com/Kodo-IDE/Kodo-Extensions/main/Extensions/Markdown-Kodo-Extension-v2.2.0.kox",
       "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/4/48/Markdown-mark.svg"
     },
     {
