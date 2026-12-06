@@ -30,7 +30,8 @@
       "author": "Kodo Team",
       "description": "TODO/FIXME tracker panel - scans open tabs and project folders for TODO, FIXME, HACK, XXX and BUG markers, grouped by file, with one-click jump to the line, marker filtering, and full Kodo theme integration.",
       "downloadUrl": "https://raw.githubusercontent.com/Kodo-IDE/Kodo-Extensions/main/Extensions/TodoTracker-v1.0.0.kox",
-      "fileName": "TodoTracker-v1.0.0.kox"
+      "fileName": "TodoTracker-v1.0.0.kox",
+      "iconUrl": "https://raw.githubusercontent.com/Kodo-IDE/Kodo-Extensions/main/Extensions/TodoTracker-icon.svg"
     }
   ]
 }
