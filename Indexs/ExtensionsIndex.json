@@ -2,13 +2,13 @@
   "extensions": [
     {
       "id": "csharp-kodo-extension",
-      "version": "v2.1.2",
+      "version": "v2.1.3",
       "name": "C# Language Support",
       "type": "language",
       "author": "Kodo Team",
       "description": "Syntax highlighting for C# files, including .csproj and most other .NET based languages.",
-      "fileName": "C#-Kodo-Extension-v2.1.2.kox",
-      "downloadUrl": "https://raw.githubusercontent.com/Kodo-IDE/Kodo-Extensions/main/Extensions/C%23-Kodo-Extension-v2.1.2.kox",
+      "fileName": "C#-Kodo-Extension-v2.1.3.kox",
+      "downloadUrl": "https://raw.githubusercontent.com/Kodo-IDE/Kodo-Extensions/main/Extensions/C%23-Kodo-Extension-v2.1.3.kox",
       "iconUrl": "https://raw.githubusercontent.com/Kodo-IDE/Kodo-Extensions/main/Extensions/csharp-logo.png"
     },
     {
