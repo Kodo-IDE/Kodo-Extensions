@@ -362,6 +362,50 @@
       "fileName": "Lua-Kodo-Extension-v1.0.0.kox",
       "downloadUrl": "https://raw.githubusercontent.com/Kodo-IDE/Kodo-Extensions/main/Extensions/Lua-Kodo-Extension-v1.0.0.kox",
       "iconUrl": "https://raw.githubusercontent.com/Kodo-IDE/Kodo-Extensions/main/Extensions/lua-icon.png"
+    },
+    {
+      "id": "dart-kodo-extension",
+      "version": "v1.0.0",
+      "name": "Dart Language Support",
+      "type": "language",
+      "author": "Kodo Team",
+      "description": "Syntax highlighting, diagnostics and language server support for Dart files.",
+      "fileName": "Dart-Kodo-Extension-v1.0.0.kox",
+      "downloadUrl": "https://raw.githubusercontent.com/Kodo-IDE/Kodo-Extensions/main/Extensions/Dart-Kodo-Extension-v1.0.0.kox",
+      "iconUrl": "https://raw.githubusercontent.com/Kodo-IDE/Kodo-Extensions/main/Extensions/dart-icon.png"
+    },
+    {
+      "id": "r-kodo-extension",
+      "version": "v1.0.0",
+      "name": "R Language Support",
+      "type": "language",
+      "author": "Kodo Team",
+      "description": "Syntax highlighting, diagnostics and language server support for R files.",
+      "fileName": "R-Kodo-Extension-v1.0.0.kox",
+      "downloadUrl": "https://raw.githubusercontent.com/Kodo-IDE/Kodo-Extensions/main/Extensions/R-Kodo-Extension-v1.0.0.kox",
+      "iconUrl": "https://raw.githubusercontent.com/Kodo-IDE/Kodo-Extensions/main/Extensions/r-icon.png"
+    },
+    {
+      "id": "perl-kodo-extension",
+      "version": "v1.0.0",
+      "name": "Perl Language Support",
+      "type": "language",
+      "author": "Kodo Team",
+      "description": "Syntax highlighting, diagnostics and language server support for Perl files.",
+      "fileName": "Perl-Kodo-Extension-v1.0.0.kox",
+      "downloadUrl": "https://raw.githubusercontent.com/Kodo-IDE/Kodo-Extensions/main/Extensions/Perl-Kodo-Extension-v1.0.0.kox",
+      "iconUrl": "https://raw.githubusercontent.com/Kodo-IDE/Kodo-Extensions/main/Extensions/perl-icon.png"
+    },
+    {
+      "id": "ruby-kodo-extension",
+      "version": "v1.0.0",
+      "name": "Ruby Language Support",
+      "type": "language",
+      "author": "Kodo Team",
+      "description": "Syntax highlighting, diagnostics and language server support for Ruby files.",
+      "fileName": "Ruby-Kodo-Extension-v1.0.0.kox",
+      "downloadUrl": "https://raw.githubusercontent.com/Kodo-IDE/Kodo-Extensions/main/Extensions/Ruby-Kodo-Extension-v1.0.0.kox",
+      "iconUrl": "https://raw.githubusercontent.com/Kodo-IDE/Kodo-Extensions/main/Extensions/ruby-icon.png"
     }
   ]
 }
