@@ -25,6 +25,28 @@
       }
     },
     {
+      "id": "cmake",
+      "name": "CMake",
+      "type": "compiler",
+      "author": "Kitware",
+      "description": "Cross-platform build system generator for C, C++ and other languages.",
+      "iconUrl": "https://cdn.simpleicons.org/cmake",
+      "fileExtensions": [".cmake"],
+      "languageExtensions": ["cpp-kodo-extension"],
+      "build": "cmake -S . -B build && cmake --build build",
+      "resolver": {
+        "kind": "github-release",
+        "repo": "Kitware/CMake",
+        "assetPattern": "^cmake-.*-windows-x86_64\\.msi$",
+        "versionPattern": "^v(.+)$"
+      },
+      "fallback": {
+        "version": "4.4.3",
+        "downloadUrl": "https://github.com/Kitware/CMake/releases/download/v4.4.3/cmake-4.4.3-windows-x86_64.msi",
+        "fileName": "cmake-4.4.3-windows-x86_64.msi"
+      }
+    },
+    {
       "id": "go",
       "name": "Go",
       "type": "compiler",
