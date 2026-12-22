@@ -11,6 +11,13 @@
       "languageExtensions": ["csharp-kodo-extension"],
       "run": "dotnet run",
       "build": "dotnet build",
+      "detect": {
+        "id": "dotnet-cli",
+        "name": ".NET SDK (dotnet)",
+        "executables": ["dotnet.exe"],
+        "versionArgs": ["--version"],
+        "multiVersion": true
+      },
       "resolver": {
         "kind": "text-pointer",
         "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/{channel}/latest.version",
@@ -34,6 +41,14 @@
       "fileExtensions": [".cmake"],
       "languageExtensions": ["cpp-kodo-extension"],
       "build": "cmake -S . -B build && cmake --build build",
+      "detect": {
+        "executables": ["cmake.exe"],
+        "versionArgs": ["--version"],
+        "paths": [
+          "%ProgramFiles%/CMake/bin",
+          "%ProgramFiles(x86)%/CMake/bin"
+        ]
+      },
       "resolver": {
         "kind": "github-release",
         "repo": "Kitware/CMake",
@@ -56,6 +71,14 @@
       "fileExtensions": [".go"],
       "run": "go run .",
       "build": "go build .",
+      "detect": {
+        "id": "go-auto",
+        "executables": ["go.exe"],
+        "paths": [
+          "%ProgramFiles%/Go/bin",
+          "%LOCALAPPDATA%/Go/bin"
+        ]
+      },
       "resolver": {
         "kind": "json-lookup",
         "url": "https://go.dev/dl/?mode=json",
@@ -84,6 +107,13 @@
       "languageExtensions": ["java-kodo-extension"],
       "run": "java {name}",
       "build": "javac {file}",
+      "detect": {
+        "id": "javac",
+        "name": "Java (JDK)",
+        "executables": ["javac.exe"],
+        "versionArgs": ["-version"],
+        "multiVersion": true
+      },
       "resolver": {
         "kind": "github-release",
         "repo": "adoptium/temurin21-binaries",
@@ -105,6 +135,12 @@
       "iconUrl": "https://cdn.simpleicons.org/llvm",
       "fileExtensions": [".c", ".cpp", ".cc", ".cxx", ".h", ".hpp"],
       "languageExtensions": ["cpp-kodo-extension"],
+      "detect": {
+        "id": "clang",
+        "name": "Clang",
+        "executables": ["clang.exe"],
+        "paths": ["%ProgramFiles%/LLVM/bin"]
+      },
       "fileCommands": {
         ".c": { "build": "clang {file} -o {name}.exe" },
         ".cpp": { "build": "clang++ {file} -o {name}.exe" },
@@ -132,6 +168,15 @@
       "iconUrl": "https://cdn.simpleicons.org/gnu",
       "fileExtensions": [".c", ".cpp", ".cc", ".cxx", ".h", ".hpp"],
       "languageExtensions": ["cpp-kodo-extension"],
+      "detect": {
+        "id": "gcc",
+        "name": "GCC",
+        "executables": ["gcc.exe", "g++.exe"],
+        "paths": [
+          "%SystemDrive%/msys64/mingw64/bin",
+          "%SystemDrive%/msys64/ucrt64/bin"
+        ]
+      },
       "fileCommands": {
         ".c": { "build": "gcc {file} -o {name}.exe" },
         ".cpp": { "build": "g++ {file} -o {name}.exe" },
@@ -159,6 +204,14 @@
       "fileExtensions": [".js", ".mjs", ".cjs"],
       "languageExtensions": ["JavaScript-kodo-extension"],
       "run": "node {file}",
+      "detect": {
+        "id": "node-auto",
+        "name": "Node.js",
+        "executables": ["node.exe"],
+        "versionArgs": ["--version"],
+        "multiVersion": true,
+        "paths": ["%ProgramFiles%/nodejs"]
+      },
       "resolver": {
         "kind": "json-lookup",
         "url": "https://nodejs.org/dist/index.json",
@@ -182,6 +235,12 @@
       "iconUrl": "https://cdn.simpleicons.org/perl",
       "fileExtensions": [".pl", ".pm"],
       "run": "perl {file}",
+      "detect": {
+        "id": "perl-auto",
+        "name": "Perl",
+        "executables": ["perl.exe"],
+        "paths": ["C:/Strawberry/perl/bin"]
+      },
       "resolver": {
         "kind": "directory-listing",
         "indexUrl": "https://strawberryperl.com/download/",
@@ -205,6 +264,13 @@
       "fileExtensions": [".py", ".pyw"],
       "languageExtensions": ["python-kodo-extension"],
       "run": "python {file}",
+      "detect": {
+        "id": "python-auto",
+        "name": "Python",
+        "executables": ["python.exe", "python3"],
+        "versionArgs": ["--version"],
+        "multiVersion": true
+      },
       "resolver": {
         "kind": "directory-listing",
         "indexUrl": "https://www.python.org/ftp/python/",
@@ -227,6 +293,10 @@
       "iconUrl": "https://cdn.simpleicons.org/ruby",
       "fileExtensions": [".rb"],
       "run": "ruby {file}",
+      "detect": {
+        "id": "ruby-auto",
+        "executables": ["ruby.exe"]
+      },
       "resolver": {
         "kind": "github-release",
         "repo": "oneclick/rubyinstaller2",
@@ -272,6 +342,10 @@
       "fileExtensions": [".swift"],
       "run": "swift {file}",
       "build": "swift build",
+      "detect": {
+        "id": "swift-auto",
+        "executables": ["swift.exe"]
+      },
       "resolver": {
         "kind": "github-release",
         "repo": "swiftlang/swift",
