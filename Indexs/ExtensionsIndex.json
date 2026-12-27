@@ -409,13 +409,13 @@
     },
     {
       "id": "slint-kodo-extension",
-      "version": "v1.0.0",
+      "version": "v1.0.1",
       "name": "Slint Language Support",
       "type": "language",
       "author": "Kodo Team",
       "description": "Syntax highlighting and language server support for Slint UI files.",
-      "fileName": "Slint-Kodo-Extension-v1.0.0.kox",
-      "downloadUrl": "https://raw.githubusercontent.com/Kodo-IDE/Kodo-Extensions/main/Extensions/Slint-Kodo-Extension-v1.0.0.kox",
+      "fileName": "Slint-Kodo-Extension-v1.0.1.kox",
+      "downloadUrl": "https://raw.githubusercontent.com/Kodo-IDE/Kodo-Extensions/main/Extensions/Slint-Kodo-Extension-v1.0.1.kox",
       "iconUrl": "https://dashboardicons.com/api/icons/external/simpleicons/slint/brand.png"
     }
   ]
