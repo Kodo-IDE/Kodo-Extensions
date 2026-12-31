@@ -156,13 +156,13 @@
     },
     {
       "id": "xml-kodo-extension",
-      "version": "v2.1.1",
+      "version": "v2.2.0",
       "name": "XML Language Support",
       "type": "language",
       "author": "Kodo Team",
       "description": "Syntax highlighting for XML and related configuration files.",
-      "fileName": "XML-Kodo-Extension-v2.1.1.kox",
-      "downloadUrl": "https://raw.githubusercontent.com/Kodo-IDE/Kodo-Extensions/main/Extensions/XML-Kodo-Extension-v2.1.1.kox",
+      "fileName": "XML-Kodo-Extension-v2.2.0.kox",
+      "downloadUrl": "https://raw.githubusercontent.com/Kodo-IDE/Kodo-Extensions/main/Extensions/XML-Kodo-Extension-v2.2.0.kox",
       "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Extensible_Markup_Language_%28XML%29_logo.svg"
     },
     {
