@@ -207,7 +207,10 @@
       "description": "Syntax highlighting for Markdown and reStructuredText files, including fenced and inline code, headings, links, tables, and warnings for unclosed fences, inline code, HTML comments and link destinations.",
       "fileName": "Markdown-Kodo-Extension-v2.2.1.kox",
       "downloadUrl": "https://raw.githubusercontent.com/Kodo-IDE/Kodo-Extensions/main/Extensions/Markdown-Kodo-Extension-v2.2.1.kox",
-      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/4/48/Markdown-mark.svg"
+      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/4/48/Markdown-mark.svg",
+      "linkedPlugins": [
+        "markdown-visualizer"
+      ]
     },
     {
       "id": "sql-kodo-extension",

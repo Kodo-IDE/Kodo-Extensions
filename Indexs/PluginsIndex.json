@@ -2,35 +2,38 @@
   "plugins": [
     {
       "id": "markdown-visualizer",
-      "version": "v1.3.1",
+      "version": "v1.4.0",
       "name": "Markdown Visualizer",
       "type": "plugin",
       "author": "Kodo Team",
-      "description": "Live markdown preview alongside the editor for .md, .markdown, .mdx and more - updates as you type, nested lists, aligned tables, task lists, GitHub alerts, syntax-highlighted code, images and badges, scroll sync, heading outline, and full Kodo theme integration.",
-      "downloadUrl": "https://raw.githubusercontent.com/Kodo-IDE/Kodo-Extensions/main/Extensions/Markdown-Visualizer-v1.3.1.kox",
-      "fileName": "Markdown-Visualizer-v1.3.1.kox",
-      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/4/48/Markdown-mark.svg"
+      "description": "Live markdown preview alongside the editor for .md, .markdown, .mdx and more - updates as you type, nested lists, aligned tables, clickable task lists, GitHub alerts, math and Mermaid blocks, syntax-highlighted code with copy, images and badges, scroll sync, heading outline, preview themes, HTML export and print, and full Kodo theme integration.",
+      "downloadUrl": "https://raw.githubusercontent.com/Kodo-IDE/Kodo-Extensions/main/Extensions/MarkdownVisualizer-v1.4.0.kox",
+      "fileName": "MarkdownVisualizer-v1.4.0.kox",
+      "iconUrl": "https://upload.wikimedia.org/wikipedia/commons/4/48/Markdown-mark.svg",
+      "linkedLanguageExtensions": [
+        "markdown-kodo-extension"
+      ]
     },
     {
       "id": "html-svg-previewer",
-      "version": "v1.0.1",
+      "version": "v1.1.0",
       "name": "HTML & SVG Previewer",
       "type": "plugin",
       "author": "Kodo Team",
-      "description": "Live SVG and embedded HTML previews beside the editor.",
-      "downloadUrl": "https://raw.githubusercontent.com/Kodo-IDE/Kodo-Extensions/main/Extensions/HtmlSvgPreviewer-v1.0.1.kox",
-      "fileName": "HtmlSvgPreviewer-v1.0.1.kox",
+      "description": "Live SVG and embedded HTML previews beside the editor, with responsive width presets, console error capture, reload on save, SVG zoom and pan, local asset resolution and localhost-only serving.",
+      "downloadUrl": "https://raw.githubusercontent.com/Kodo-IDE/Kodo-Extensions/main/Extensions/HtmlSvgPreviewer-v1.1.0.kox",
+      "fileName": "HtmlSvgPreviewer-v1.1.0.kox",
       "iconUrl": "https://raw.githubusercontent.com/Kodo-IDE/Kodo-Extensions/main/Extensions/HtmlSvgPreviewer-icon.svg"
     },
     {
       "id": "todo-tracker",
-      "version": "v1.0.0",
+      "version": "v1.1.0",
       "name": "TODO Tracker",
       "type": "plugin",
       "author": "Kodo Team",
-      "description": "TODO/FIXME tracker panel - scans open tabs and project folders for TODO, FIXME, HACK, XXX and BUG markers, grouped by file, with one-click jump to the line, marker filtering, and full Kodo theme integration.",
-      "downloadUrl": "https://raw.githubusercontent.com/Kodo-IDE/Kodo-Extensions/main/Extensions/TodoTracker-v1.0.0.kox",
-      "fileName": "TodoTracker-v1.0.0.kox",
+      "description": "TODO/FIXME tracker panel - scans open tabs and project folders for task markers with priorities, custom tags, grouping by file/tag/folder, saved filters, ignore rules, status bar count and CSV/JSON export.",
+      "downloadUrl": "https://raw.githubusercontent.com/Kodo-IDE/Kodo-Extensions/main/Extensions/TodoTracker-v1.1.0.kox",
+      "fileName": "TodoTracker-v1.1.0.kox",
       "iconUrl": "https://raw.githubusercontent.com/Kodo-IDE/Kodo-Extensions/main/Extensions/TodoTracker-icon.svg"
     }
   ]
